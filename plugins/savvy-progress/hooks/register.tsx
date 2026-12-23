@@ -371,8 +371,8 @@ const TIER_MODEL: Record<string, [model: string, effort: string]> = {
   fable: ['Fable', 'high'],
   heavy: ['Opus', 'xhigh'],
   careful: ['Opus', 'high'],
-  medium: ['Opus', 'medium'],
-  light: ['Opus', 'low'],
+  medium: ['Sonnet', 'medium'],
+  light: ['Sonnet', 'low'],
 }
 
 // "Opus · xhigh", with the effort word in the panel's language; '' for an unknown tier.

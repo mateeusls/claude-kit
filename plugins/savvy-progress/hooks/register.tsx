@@ -394,8 +394,10 @@ type Price = [input: number, output: number, cacheRead: number, cacheWrite: numb
 const PRICES: [RegExp, Price][] = [
   [/(fable|mythos)-5-1/, [10, 50, 0.25, 20]],
   [/fable|mythos/, [10, 50, 1, 20]],
+  [/opus-5-6/, [4, 20, 0.2, 8]],
   [/opus-5-5/, [4, 20, 0.2, 8]],
   [/opus/, [5, 25, 0.5, 10]],
+  [/sonnet-5-6/, [2, 10, 0.1, 4]],
   [/sonnet-5-5/, [2, 10, 0.1, 4]],
   [/sonnet-5/, [2, 10, 0.2, 4]],
   [/sonnet/, [3, 15, 0.3, 6]],

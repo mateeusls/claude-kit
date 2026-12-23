@@ -37,9 +37,11 @@ const TURN: Usage = { input_tokens: 1e6, output_tokens: 1e6, cache_read_input_to
 const PRICED: readonly (readonly [model: string, shown: string])[] = [
   ['claude-fable-5-1', '$80.5'], // 10 + 50 + 2 × 0.25 + 20
   ['claude-fable-5', '$82.0'], // 10 + 50 + 2 × 1 + 20
+  ['claude-opus-5-6', '$32.4'], // 4 + 20 + 2 × 0.20 + 8
   ['claude-opus-5-5', '$32.4'], // 4 + 20 + 2 × 0.20 + 8
   ['claude-opus-5', '$41.0'], // 5 + 25 + 2 × 0.50 + 10
   ['claude-opus-4-8', '$41.0'],
+  ['claude-sonnet-5-6', '$16.2'], // 2 + 10 + 2 × 0.10 + 4
   ['claude-sonnet-5-5', '$16.2'], // 2 + 10 + 2 × 0.10 + 4
   ['claude-sonnet-5', '$16.4'], // 2 + 10 + 2 × 0.20 + 4
   ['claude-sonnet-4-6', '$24.6'], // 3 + 15 + 2 × 0.30 + 6
